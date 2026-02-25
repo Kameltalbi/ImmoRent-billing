@@ -1,0 +1,67 @@
+name: immorent
+description: Application de gestion locative pour propriétaires bailleurs - Quittances, paiements, charges et bilan énergétique
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  cupertino_icons: ^1.0.6
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Database
+  sqflite: ^2.3.0
+  path_provider: ^2.1.1
+  
+  # PDF Generation
+  pdf: ^3.10.7
+  printing: ^5.11.1
+  
+  # File Handling
+  file_picker: ^6.1.1
+  image_picker: ^1.0.4
+  path: ^1.8.3
+  
+  # Email & Sharing
+  share_plus: ^7.2.1
+  url_launcher: ^6.2.1
+  mailer: ^6.0.1
+  
+  # UI Components
+  intl: ^0.18.1
+  flutter_svg: ^2.0.9
+  fl_chart: ^0.65.0
+  
+  # Date & Time
+  table_calendar: ^3.0.9
+  
+  # Utilities
+  uuid: ^4.2.1
+  
+  # OCR for document scanning
+  google_ml_kit: ^0.16.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  flutter_launcher_name: ^0.0.1
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/app_icon.png"
